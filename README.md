@@ -1,4 +1,4 @@
-# 06 — Bluetooth Pan-Tilt Servo Control
+# Bluetooth Pan-Tilt Servo Control
 
 Two SG90 servos mounted as a pan-tilt bracket (e.g. for a phone/laser pointer holder),
 controlled from your phone over Bluetooth by sending simple text commands.
